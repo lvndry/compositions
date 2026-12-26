@@ -8,6 +8,7 @@ Public collection of single-file HTML **compositions** made with
 
 - [Index](https://lvndry.github.io/compositions/) — all public compositions, with URLs
 - [How the Jazz composition tool works](https://lvndry.github.io/compositions/composition-tool.html)
+- [How QR codes work](https://lvndry.github.io/compositions/how-qr-codes-work/)
 
 ## Structure
 
